@@ -1,29 +1,48 @@
 <!DOCTYPE html>
 <html lang="cat"> <!-- Llenguatge català -->
+
 <head>
     <meta charset="UTF-8"> <!-- Codificació de caràcters per a que es vegin correctament els accents i la ç -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configuració per a que el disseny sigui responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configuració per a que el disseny sigui responsive -->
     <meta name="author" content="Annabel Pizarro"> <!-- Autor del projecte -->
-    <link rel="stylesheet" src="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
+    <link rel="stylesheet" href="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
     <link rel="icon" href="media/imatges/favicon.ico" sizes="any"> <!-- Icona de la pàgina web -->
     <title>Pet&Co, tot per als teus animals</title>
-    <meta name="description" content="Botiga d'articles per a mascotes a Tarragona, amb tenda física i botiga en línia."> <!-- Descripció de la pàgina web -->
+    <meta name="description"
+        content="Botiga d'articles per a mascotes a Tarragona, amb tenda física i botiga en línia.">
+    <!-- Descripció de la pàgina web -->
 </head>
+
 <body>
-    <header>
-        <h1>Pet&Co</h1>
+    <header id="Capcalera_sticky">
         <nav>
-            
+            <a href="index.html">Inici</a> <!-- Logo de la pàgina web -->
+            <a href="contacte.html">Contacte</a> <!-- Enllaç a la pàgina de contacte -->
+            <a href="events.html">Esdeveniments</a> <!-- Enllaç a la pàgina d'esdeveniments -->
+            <a href="quiSom.html">Qui som</a> <!-- Enllaç a la pàgina de qui som -->
         </nav>
+        <section class="telefon">
+            <p><img class="icones" src="media/imatges/Telefon_icona.svg" alt="Telèfon"> 977 00 00 00</p>
+            <p><a href="mailto:info@petco.cat">info@petco.cat</a></p>
+            <p>Tarragona · Dl-Dv 9-18h</p>
+        </section>
     </header>
     <main>
-        <section>
+        <div class="avis-galetes">
+            <img class="icona-galeta" src="media/imatges/Galeta_icona.png" alt="Icona de galeta">
+            <p>Aquesta web només utilitza galetes tècniques necessàries per funcionar. No fem servir galetes de
+                seguiment ni de publicitat. Més informació a la <a href="politicaPrivacitat.html">política de privacitat</a>.
+            </p>
+        </div>
+        <section class="seccio">
             <h2>Benvingut a Pet&Co</h2>
             <p>Benvingut a la nostra botiga virtual! Aquí trobaràs tots els articles que el teu animal necessita.</p>
         </section>
     </main>
     <footer>
-        <p>&copy; 2023 Pet&Co. Tots els drets reservats.</p>
+        <p>&copy; 2026 Pet&Co. Tots els drets reservats.</p>
     </footer>
 </body>
+
 </html>

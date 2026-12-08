@@ -1,12 +1,78 @@
+/* ===== General ===== */
 body {
     background-color: #e8e1cb;
     font-family: 'Arial', sans-serif;
     margin: 0;
 }
 
-header, footer {
-    background-color: #5fa253;
-    color: #e7e1cb;
+/* ===== Cajas: mismo ancho y centradas ===== */
+#Capcalera_sticky, footer, .avis-galetes, .seccio {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
     padding: 16px;
 }
-    
+
+/* ===== Capçalera i footer ===== */
+#Capcalera_sticky, footer {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    text-align: center;
+    background-color: #5fa253;
+    color: #e7e1cb;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+}
+
+header a {
+    text-decoration: none;
+    color: #e7e1cb;
+    font-weight: bold;
+    padding: 25px;
+}
+
+.telefon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.icones, .icona-galeta {
+    height: 20px;
+}
+
+/* ===== Avís de galetes ===== */
+.avis-galetes {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    background-color: #e9b37d;
+    color: #3b2a1a;
+}
+
+.avis-galetes p {
+    margin: 0;
+}
+
+.avis-galetes a {
+    color: #3b2a1a;
+    font-weight: bold;
+}
+
+/* ===== Seccions ===== */
+.seccio {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #e8e1cb9d;
+}
