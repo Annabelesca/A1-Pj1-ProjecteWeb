@@ -1,13 +1,13 @@
 /* ===== General ===== */
 body {
     background-color: #e8e1cb;
-    font-family: 'Arial', sans-serif;
+    font-family: 'PT Serif', serif;
     margin: 0;
 }
 
 /* ===== Cajas: mismo ancho y centradas ===== */
 #Capcalera_sticky, footer, .avis-galetes, .seccio {
-    width: 70%;
+    width: 85%;
     margin-left: auto;
     margin-right: auto;
     border-radius: 25px;
@@ -46,7 +46,7 @@ header a {
 }
 
 .icones, .icona-galeta {
-    height: 20px;
+    height: 30px;
 }
 
 /* ===== Avís de galetes ===== */
@@ -54,8 +54,8 @@ header a {
     display: flex;
     align-items: center;
     gap: 16px;
-    margin-top: 24px;
-    margin-bottom: 24px;
+    margin-top: 20px;
+    margin-bottom: 20px;
     background-color: #e9b37d;
     color: #3b2a1a;
 }
@@ -71,8 +71,21 @@ header a {
 
 /* ===== Seccions ===== */
 .seccio {
-    margin-top: 20px;
-    margin-bottom: 20px;
-    padding: 20px;
     background-color: #e8e1cb9d;
+    margin-bottom: 20px;
+    text-align: justify;
 }
+
+.contenidorIndex{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 40px;
+    grid-template-areas: 
+        "sec1 sec1 not"
+        "sec2 sec2 not";
+}
+
+.seccio-1 { grid-area: sec1; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}
+.seccio-2 { grid-area: sec2; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}
+.noticies  { grid-area: not; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}

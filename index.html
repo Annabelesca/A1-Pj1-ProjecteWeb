@@ -6,8 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Configuració per a que el disseny sigui responsive -->
     <meta name="author" content="Annabel Pizarro"> <!-- Autor del projecte -->
-    <link rel="stylesheet" href="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
+
     <link rel="icon" href="media/imatges/favicon.ico" sizes="any"> <!-- Icona de la pàgina web -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
+
     <title>Pet&Co, tot per als teus animals</title>
     <meta name="description"
         content="Botiga d'articles per a mascotes a Tarragona, amb tenda física i botiga en línia.">
@@ -17,6 +23,7 @@
 <body>
     <header id="Capcalera_sticky">
         <nav>
+            <img class="icones" src="media/imatges/logo.png" alt="Logo">
             <a href="index.html">Inici</a> <!-- Logo de la pàgina web -->
             <a href="contacte.html">Contacte</a> <!-- Enllaç a la pàgina de contacte -->
             <a href="events.html">Esdeveniments</a> <!-- Enllaç a la pàgina d'esdeveniments -->
@@ -29,15 +36,74 @@
         </section>
     </header>
     <main>
-        <div class="avis-galetes">
+        <section class="avis-galetes">
             <img class="icona-galeta" src="media/imatges/Galeta_icona.png" alt="Icona de galeta">
             <p>Aquesta web només utilitza galetes tècniques necessàries per funcionar. No fem servir galetes de
-                seguiment ni de publicitat. Més informació a la <a href="politicaPrivacitat.html">política de privacitat</a>.
+                seguiment ni de publicitat. Més informació a la <a href="politicaPrivacitat.html">política de
+                    privacitat</a>.
             </p>
-        </div>
-        <section class="seccio">
-            <h2>Benvingut a Pet&Co</h2>
-            <p>Benvingut a la nostra botiga virtual! Aquí trobaràs tots els articles que el teu animal necessita.</p>
+        </section>
+        <section class="seccio contenidorIndex">
+            <section class="seccio-1">
+                <H1>Alimentació saludable per a mascotes</H1>
+                <p>Una alimentació de qualitat és el pilar fonamental perquè el teu company gaudeixi d'una vida llarga,
+                    activa i plena d'energia. Cada etapa de la seva vida —des dels primers mesos com a cadell fins a
+                    l'edat adulta o sènior— requereix una aportació específica de proteïnes, greixos saludables,
+                    vitamines i minerals que afavoreixin el desenvolupament muscular, enforteixin el sistema immunitari,
+                    protegeixin les articulacions i garanteixin una digestió lleugera.</p>
+                <p>A la secció d'alimentació de Pet&Co hem seleccionat amb molt de criteri una àmplia varietat de
+                    productes adaptats a totes les mides, races i necessitats nutricionals. Hi trobaràs des de pinso sec
+                    elaborat amb ingredients naturals de primera qualitat i receptes sense cereals (grain-free), fins a
+                    menjar humit molt apetitós, dietes formulades per a digestions sensibles o control de pes, i snacks
+                    saludables per premiar-los sense descuidar la seva línia.</p>
+                <p>A Pet&Co prioritzem la salut del teu company amb una alimentació nutricionalment balancejada i, a
+                    més, deliciosa per als teus peluts. Perquè creiem que cuidar-los per dins és la millor manera
+                    d'estimar-los, i volem que cada àpat sigui un moment segur, nutritiu i irresistible.</p>
+            </section>
+            <section class="seccio-2">
+                <h1>Higiene adequada per a mascotes</h1>
+                <p>Mantenir una bona rutina d'higiene va molt més enllà de l'estètica: és una part essencial de la salut
+                    preventiva del teu animal de companyia. Una neteja regular i adequada ajuda a evitar irritacions
+                    cutànies, controla l'aparició de nusos, redueix la caiguda excessiva del pèl i prevé infeccions a
+                    les orelles, els ulls o la boca, fent que el teu company se senti còmode, fresc i protegit cada dia.
+                </p>
+                <p>A Pet&Co posem al teu abast una gamma completa de productes d'higiene desenvolupats amb fórmules
+                    suaus, segures i totalment respectuoses amb el pH natural de la seva pell. Comptem amb xampús
+                    hidratants i hipoal·lergènics, condicionadors, raspalls i pintes adaptats a cada tipus de mantell,
+                    tovalloletes netejadores per al dia a dia, solucions específiques per a la cura ocular i auricular,
+                    i productes d'higiene dental per mantenir una boca sana i sense tosca.</p>
+                <p>Sabem que el moment del bany o del raspallat pot ser tot un repte; per això a Pet&Co seleccionem
+                    solucions pràctiques i agradables que converteixen la rutina de cura personal en una experiència
+                    tranquil·la, fàcil i positiva tant per a tu com per als teus peluts.</p>
+            </section>
+            <aside class="noticies">
+                <h1>Notícies</h1>
+                <h3>Canvi d'alimentació, grapat a grapat</h3>
+                <p>Canviar l'alimentació del teu gos o gat és un procés habitual, ja sigui perquè passa d'etapa de
+                    creixement, perquè necessita una dieta específica o perquè vols oferir-li una recepta més natural.
+                    Tot i això, fer-ho de cop pot provocar molèsties digestives com gasos, vòmits o femtes toves.
+                    Per evitar-ho, el secret és fer una transició progressiva d'entre 7 i 10 dies:</p>
+                <ul>
+                    <li>Dies 1 i 2: 75% de l'aliment anterior i 25% del nou</li>
+                    <li>Dies 3 i 4: 50% de l'aliment anterior i 50% del nou</li>
+                    <li>Dies 5 i 6: 25% de l'aliment anterior i 75% del nou</li>
+                    <li>A partir del dia 7: 100% del nou aliment</li>
+                </ul>
+                <p>Durant aquest procés, observa la seva energia, la gana i l'aspecte de les femtes. Si notes que li
+                    costa adaptar-se, allarga cada fase un parell de dies més. A Pet&Co t'ajudem a triar la millor opció
+                    segons les necessitats del teu company perquè el canvi sigui tot un èxit.u</p>
+                <h3>El raspall, l'enemic del pèl mort</h3>
+                <p>Sovint associem el raspallat amb mantenir el pelatge bonic i lliure de nusos, però aquesta rutina
+                    diària o setmanal té beneficis molt més profunds per a la salut del teu animal de companyia.
+                    Raspallar el teu pelut de manera regular ajuda a eliminar el pèl mort i la brutícia acumulada,
+                    millora la ventilació de la pell i distribueix els olis naturals que mantenen el mantell hidratat i
+                    protegit. A més, estimula la circulació sanguínia i et permet detectar a temps petites ferides,
+                    irritacions o paràsits externs.
+                    En el cas dels gats, el raspallat és especialment clau per prevenir la formació de boles de pèl a
+                    l'estómac. Tria sempre una pinta o raspall adequat al tipus de pèl del teu company i acompanya el
+                    moment amb carícies o un petit premi: així ho associarà amb una estona de relaxació i complicitat
+                    amb tu.</p>
+            </aside>
         </section>
     </main>
     <footer>
