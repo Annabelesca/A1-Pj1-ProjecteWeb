@@ -1,61 +1,156 @@
-/* ===== General ===== */
+/* ===== 1. Fonts (PT Serif) ===== */
+@font-face {
+    font-family: 'PT Serif';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../media/fonts/pt-serif-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'PT Serif';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../media/fonts/pt-serif-latin-400-italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'PT Serif';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../media/fonts/pt-serif-latin-700-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'PT Serif';
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../media/fonts/pt-serif-latin-700-italic.woff2') format('woff2');
+}
+
+
+/* ===== 2. Base (serà comú per a totes les mides) ===== */
+* {
+    box-sizing: border-box; /* El padding i el border compten dins de l'amplada */
+}
+
 body {
     background-color: #e8e1cb;
     font-family: 'PT Serif', serif;
     margin: 0;
+    line-height: 1.6;
 }
 
-/* ===== Cajas: mismo ancho y centradas ===== */
-#Capcalera_sticky, footer, .avis-galetes, .seccio {
-    width: 85%;
+
+/* ===== 3. Caixes comunes (capçalera, footer, avís i seccions) ===== */
+/* Amplada, centrades, amb vores arrodonides i ombra */
+#Capcalera_sticky,
+footer,
+.avis-galetes,
+.seccio {
+    width: 92%;
     margin-left: auto;
     margin-right: auto;
+    padding: 16px;
     border-radius: 25px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
-    padding: 16px;
 }
 
-/* ===== Capçalera i footer ===== */
-#Capcalera_sticky, footer {
-    position: sticky;
-    top: 0;
-    z-index: 10;
+/* Separació a dalt i baix de les caixes de contingut */
+.avis-galetes,
+.seccio {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* ===== 4. Capçalera, menú i footer ===== */
+/* Aspecte comú de capçalera i footer */
+#Capcalera_sticky,
+footer {
     text-align: center;
     background-color: #5fa253;
     color: #e7e1cb;
 }
 
+#Capcalera_sticky {
+    margin-top: 10px;
+}
+
+footer {
+    margin-bottom: 10px;
+}
+
+/* Capçalera: en mòbil, menú a dalt i dades de contacte a sota */
 header {
     display: grid;
-    grid-template-columns: 1.5fr 1fr;
+    grid-template-columns: 1fr;
+    gap: 15px;
     align-items: center;
 }
 
-header a {
-    text-decoration: none;
-    color: #e7e1cb;
-    font-weight: bold;
-    padding: 25px;
-}
-
-.telefon {
+/* Menú de navegació */
+nav {
     display: flex;
+    flex-wrap: wrap; /* Els enllaços baixen de línia si no hi caben */
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
 }
 
-.icones, .icona-galeta {
-    height: 30px;
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
 }
 
-/* ===== Avís de galetes ===== */
-.avis-galetes {
+/* Dades de contacte */
+.telefon {
+    display: flex;
+    flex-direction: column; /* En mòbil, una sota l'altra */
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+}
+
+.telefon p {
+    margin: 0;
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    gap: 6px;
+}
+
+.telefon a {
+    text-decoration: underline;
+    padding: 0; /* Sense el padding gran dels enllaços del menú */
+}
+
+/* Color crema per a tots els enllaços de la capçalera i el footer */
+nav a,
+.telefon a,
+footer a {
+    color: #e7e1cb;
+}
+
+/* Icones (logo, telèfon i galeta) */
+.icones,
+.icona-galeta {
+    height: 30px;
+    width: auto;
+}
+
+
+/* ===== 5. Avís de galetes ===== */
+.avis-galetes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
     background-color: #e9b37d;
     color: #3b2a1a;
 }
@@ -69,23 +164,139 @@ header a {
     font-weight: bold;
 }
 
-/* ===== Seccions ===== */
+
+/* ===== 6) Seccions i grid de la pàgina d'inici ===== */
 .seccio {
     background-color: #e8e1cb9d;
-    margin-bottom: 20px;
-    text-align: justify;
+    text-align: left;
 }
 
-.contenidorIndex{
+/* Grid: en mòbil, una columna amb l'ordre secció 1, 2 i notícies */
+.contenidorIndex {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    gap: 40px;
-    grid-template-areas: 
-        "sec1 sec1 not"
-        "sec2 sec2 not";
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "sec1"
+        "sec2"
+        "not";
 }
 
-.seccio-1 { grid-area: sec1; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}
-.seccio-2 { grid-area: sec2; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}
-.noticies  { grid-area: not; border: 1px solid #333; padding: 15px; border-radius: 25px; background-color: #f3efe29d;}
+/* Aspecte comú dels tres apartats interiors (seecio 1, 2 i notícies) */
+.seccio-1,
+.seccio-2,
+.noticies {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 25px;
+    background-color: #f3efe29d;
+}
+
+/* Àrea del grid de cadascuna */
+.seccio-1 { grid-area: sec1; }
+.seccio-2 { grid-area: sec2; }
+.noticies { grid-area: not; }
+
+/* Imatges de menjar (secció 1): centrades i adaptables */
+.imatges-menjar {
+    display: flex;
+    flex-wrap: wrap; /* Si no caben, la segona baixa */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Mai més amples que la caixa */
+.imatgeMenjar {
+    width: 300px;
+    max-width: 100%; 
+    height: auto;
+}
+
+
+/* ===== 7. Títols ===== */
+h1 {
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+/* Títol principal de la pàgina, centrat sobre les caixes */
+main > h1 {
+    width: 90%;
+    margin: 20px auto 0;
+    text-align: center;
+}
+
+
+/* ===== 8. Tauleta (a partir de 768 px) ===== */
+@media screen and (min-width: 768px) {
+
+    #Capcalera_sticky,
+    footer,
+    .avis-galetes,
+    .seccio {
+        width: 90%;
+    }
+
+    .avis-galetes {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .telefon {
+        flex-direction: row; /* Dades de contacte en horitzontal */
+        gap: 15px;
+    }
+
+    .seccio {
+        text-align: justify;
+    }
+}
+
+
+/* ===== 9) PC (a partir de 1024 px) ===== */
+@media screen and (min-width: 1024px) {
+
+    /* Evita que les caixes s'estirin massa en monitors grans */
+    #Capcalera_sticky,
+    footer,
+    .avis-galetes,
+    .seccio,
+    main > h1 {
+        max-width: 1200px;
+    }
+
+    /* La capçalera només és sticky a PC, on hi ha espai vertical */
+    #Capcalera_sticky {
+        position: sticky;
+        top: 10px;
+        z-index: 10;
+    }
+
+    /* Capçalera en 2 columnes: menú (1,5) i dades de contacte (1) */
+    header {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    nav {
+        justify-content: flex-start;
+    }
+
+    nav a {
+        padding: 15px 20px;
+    }
+
+    .telefon {
+        justify-content: flex-end;
+    }
+
+    /* Grid de 3 columnes: seccions a l'esquerra i notícies a la dreta (2 files) */
+    .contenidorIndex {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+        gap: 40px;
+        grid-template-areas:
+            "sec1 sec1 not"
+            "sec2 sec2 not";
+    }
+}
