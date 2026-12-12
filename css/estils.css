@@ -34,7 +34,8 @@
 
 /* ===== 2. Base (serà comú per a totes les mides) ===== */
 * {
-    box-sizing: border-box; /* El padding i el border compten dins de l'amplada */
+    box-sizing: border-box;
+    /* El padding i el border compten dins de l'amplada */
 }
 
 body {
@@ -43,7 +44,6 @@ body {
     margin: 0;
     line-height: 1.6;
 }
-
 
 /* ===== 3. Caixes comunes (capçalera, footer, avís i seccions) ===== */
 /* Amplada, centrades, amb vores arrodonides i ombra */
@@ -95,7 +95,8 @@ header {
 /* Menú de navegació */
 nav {
     display: flex;
-    flex-wrap: wrap; /* Els enllaços baixen de línia si no hi caben */
+    flex-wrap: wrap;
+    /* Els enllaços baixen de línia si no hi caben */
     justify-content: center;
     align-items: center;
     gap: 10px;
@@ -110,7 +111,8 @@ nav a {
 /* Dades de contacte */
 .telefon {
     display: flex;
-    flex-direction: column; /* En mòbil, una sota l'altra */
+    flex-direction: column;
+    /* En mòbil, una sota l'altra */
     justify-content: center;
     align-items: center;
     gap: 6px;
@@ -126,7 +128,8 @@ nav a {
 
 .telefon a {
     text-decoration: underline;
-    padding: 0; /* Sense el padding gran dels enllaços del menú */
+    padding: 0;
+    /* Sense el padding gran dels enllaços del menú */
 }
 
 /* Color crema per a tots els enllaços de la capçalera i el footer */
@@ -182,25 +185,39 @@ footer a {
         "not";
 }
 
+
+/* Àrea del grid de cadascuna */
+.seccio-1 {
+    grid-area: sec1;
+}
+
+.seccio-2 {
+    grid-area: sec2;
+}
+
+.noticies {
+    grid-area: not;
+}
+
 /* Aspecte comú dels tres apartats interiors (seecio 1, 2 i notícies) */
 .seccio-1,
 .seccio-2,
-.noticies {
-    padding: 10px;
+.noticies,
+.dades,
+.formulari,
+.mapa {
+    padding: 30px;
     border: 1px solid #333;
     border-radius: 25px;
     background-color: #f3efe29d;
 }
 
-/* Àrea del grid de cadascuna */
-.seccio-1 { grid-area: sec1; }
-.seccio-2 { grid-area: sec2; }
-.noticies { grid-area: not; }
 
 /* Imatges de menjar (secció 1): centrades i adaptables */
-.imatges-menjar {
+.contenidorImatges {
     display: flex;
-    flex-wrap: wrap; /* Si no caben, la segona baixa */
+    flex-wrap: wrap;
+    /* Si no caben, la segona baixa */
     justify-content: center;
     align-items: center;
     gap: 20px;
@@ -209,10 +226,9 @@ footer a {
 /* Mai més amples que la caixa */
 .imatgeMenjar {
     width: 300px;
-    max-width: 100%; 
+    max-width: 100%;
     height: auto;
 }
-
 
 /* ===== 7. Títols ===== */
 h1 {
@@ -221,10 +237,90 @@ h1 {
 }
 
 /* Títol principal de la pàgina, centrat sobre les caixes */
-main > h1 {
+main>h1 {
     width: 90%;
     margin: 20px auto 0;
     text-align: center;
+}
+
+/* ===== Contacte (dades, formulari i mapa) ===== */
+/* Text destacat de les dades de contacte (Direcció, Telèfon...) */
+.miniTitol {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
+.contenidorContacte {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "dades"
+        "formulari"
+        "mapa";
+}
+
+/* Àrea del grid de cadascuna */
+.dades {
+    grid-area: dades;
+}
+
+.formulari {
+    grid-area: formulari;
+}
+
+.mapa {
+    grid-area: mapa;
+}
+
+/* Formulari: els camps en una sola columna, un sota l'altre */
+.contenidorFormulari {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Els camps del formulari hereten la tipografia de la pàgina */
+input,
+textarea,
+select,
+button {
+    font-family: inherit;   /* Agafa la font del cos */
+    font-size: 1rem;    /*Evitem que es canviï la mida del text*/
+}
+
+/* Etiqueta damunt de cada camp */
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+/* Camps de text i correu: a tot l'ample de la caixa */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    height: 50px;
+}
+
+/* Quadre del missatge */
+textarea {
+    width: 100%;
+    height: 150px;
+}
+
+/* Enllaç de la política de privacitat dins del formulari i del mapa */
+form a, .mapa p a {
+    color: #000000;
+}
+
+/* Mapa: mai més ample que la caixa */
+.imatgeMapa {
+    width: 800px;
+    max-width: 100%;
+    height: auto;
 }
 
 
@@ -244,7 +340,8 @@ main > h1 {
     }
 
     .telefon {
-        flex-direction: row; /* Dades de contacte en horitzontal */
+        flex-direction: row;
+        /* Dades de contacte en horitzontal */
         gap: 15px;
     }
 
@@ -262,7 +359,7 @@ main > h1 {
     footer,
     .avis-galetes,
     .seccio,
-    main > h1 {
+    main>h1 {
         max-width: 1200px;
     }
 
