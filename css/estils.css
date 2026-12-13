@@ -223,6 +223,23 @@ footer a {
     grid-area: proveidors;
 }
 
+/* Grid: en mòbil, una columna amb l'ordre introduccio, foto1, foto2, video, taula, llista i formulari*/
+.contenidorEvents {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "introduccio"
+        "foto1"
+        "foto2"
+        "video"
+        "taula"
+        "llista"
+        "formulari";
+}
+
+
+
 /* Aspecte comú dels tres apartats interiors (seecio 1, 2 i notícies) */
 .seccio-1,
 .seccio-2,
@@ -232,7 +249,14 @@ footer a {
 .mapa,
 .fundador1,
 .fundador2,
-.proveidors {
+.proveidors,
+.introduccio,
+.foto1,
+.foto2,
+.video,
+.taula,
+.llista,
+.formulari {
     padding: 30px;
     border: 1px solid #333;
     border-radius: 25px;
@@ -259,9 +283,24 @@ footer a {
 
 /* Fotos de les fundadores (Qui som): mai més amples que la caixa */
 .imatgeMara {
-    width: 300px;
+    width: 350px;
     max-width: 100%;
     height: auto;
+}
+
+.imatgeAdopcio {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Imatges de menjar (secció 1): centrades i adaptables */
+.contenidorVideo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
 }
 
 
@@ -294,6 +333,34 @@ main>h1 {
         "dades"
         "formulari"
         "mapa";
+}
+
+/* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
+.contenidorFormulariEvents {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "nom"
+        "email"
+        "activitats"
+        "politica";
+}
+
+.nom {
+    grid-area: nom;
+}
+
+.email {
+    grid-area: email;
+}
+
+.activitats {
+    grid-area: activitats;
+}
+
+.politica {
+    grid-area: politica;
 }
 
 /* Àrea del grid de cadascuna */
@@ -369,6 +436,13 @@ form a,
     border-radius: 10px;
 }
 
+.videoAdopcio {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+
 
 /* ===== 9. Tauleta (a partir de 768 px) ===== */
 @media screen and (min-width: 768px) {
@@ -403,6 +477,17 @@ form a,
         grid-template-areas:
             "fundador1 fundador2"
             "proveidors proveidors";
+    }
+
+    /* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
+    .contenidorFormulariEvents {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        grid-template-areas:
+            "nom activitats"
+            "email activitats"
+            "politica politica";
     }
 }
 
