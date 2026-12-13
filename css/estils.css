@@ -243,7 +243,7 @@ main>h1 {
     text-align: center;
 }
 
-/* ===== Contacte (dades, formulari i mapa) ===== */
+/* ===== 8. Contacte (dades, formulari i mapa) ===== */
 /* Text destacat de les dades de contacte (Direcció, Telèfon...) */
 .miniTitol {
     font-size: 1.2rem;
@@ -286,8 +286,10 @@ input,
 textarea,
 select,
 button {
-    font-family: inherit;   /* Agafa la font del cos */
-    font-size: 1rem;    /*Evitem que es canviï la mida del text*/
+    font-family: inherit;
+    /* Agafa la font del cos */
+    font-size: 1rem;
+    /* Evitem que es canviï la mida del text */
 }
 
 /* Etiqueta damunt de cada camp */
@@ -312,7 +314,8 @@ textarea {
 }
 
 /* Enllaç de la política de privacitat dins del formulari i del mapa */
-form a, .mapa p a {
+form a,
+.mapa p a {
     color: #000000;
 }
 
@@ -324,7 +327,7 @@ form a, .mapa p a {
 }
 
 
-/* ===== 8. Tauleta (a partir de 768 px) ===== */
+/* ===== 9. Tauleta (a partir de 768 px) ===== */
 @media screen and (min-width: 768px) {
 
     #Capcalera_sticky,
@@ -351,7 +354,7 @@ form a, .mapa p a {
 }
 
 
-/* ===== 9) PC (a partir de 1024 px) ===== */
+/* ===== 10. PC (a partir de 1024 px) ===== */
 @media screen and (min-width: 1024px) {
 
     /* Evita que les caixes s'estirin massa en monitors grans */
@@ -395,5 +398,15 @@ form a, .mapa p a {
         grid-template-areas:
             "sec1 sec1 not"
             "sec2 sec2 not";
+    }
+
+    /* Contacte: dades i formulari en 2 columnes (1,4 i 1) i el mapa a sota */
+    .contenidorContacte {
+        grid-template-columns: 1.4fr 1fr;
+        grid-template-rows: auto;
+        gap: 40px;
+        grid-template-areas:
+            "dades formulari"
+            "mapa mapa";
     }
 }
