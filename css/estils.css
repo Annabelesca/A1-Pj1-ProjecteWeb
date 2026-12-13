@@ -199,13 +199,40 @@ footer a {
     grid-area: not;
 }
 
+/* Qui som. Grid: en mòbil, una columna amb l'ordre fundador 1, fundador 2 i proveïdors */
+.contenidorQuiSom {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "fundador1"
+        "fundador2"
+        "proveidors";
+}
+
+/* Àrea del grid de cadascuna */
+.fundador1 {
+    grid-area: fundador1;
+}
+
+.fundador2 {
+    grid-area: fundador2;
+}
+
+.proveidors {
+    grid-area: proveidors;
+}
+
 /* Aspecte comú dels tres apartats interiors (seecio 1, 2 i notícies) */
 .seccio-1,
 .seccio-2,
 .noticies,
 .dades,
 .formulari,
-.mapa {
+.mapa,
+.fundador1,
+.fundador2,
+.proveidors {
     padding: 30px;
     border: 1px solid #333;
     border-radius: 25px;
@@ -229,6 +256,14 @@ footer a {
     max-width: 100%;
     height: auto;
 }
+
+/* Fotos de les fundadores (Qui som): mai més amples que la caixa */
+.imatgeMara {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
 
 /* ===== 7. Títols ===== */
 h1 {
@@ -324,6 +359,14 @@ form a,
     width: 800px;
     max-width: 100%;
     height: auto;
+}
+
+/* Logos dels proveïdors (Qui som): mai més amples que la caixa */
+.imatgeProveidor {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
 }
 
 
