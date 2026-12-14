@@ -32,7 +32,7 @@
         </section>
     </header>
     <main>
-        <h1>Pet&Co, tot per als teus animals</h1>
+        <h1>Pet&Co, vine a descobrir el teu pròxim millor amic</h1>
         <section class="avis-galetes">
             <img class="icona-galeta" src="media/imatges/Galeta_icona.png" alt="Icona de galeta">
             <p>Aquesta web només utilitza galetes tècniques necessàries per funcionar. No fem servir galetes de
@@ -40,10 +40,11 @@
                     privacitat</a>.
             </p>
         </section>
-        <section class="seccio contenedorEvents">
-            <section class="seccio introduccio">
+        <section class="seccio contenidorEvents">
+            <section class="introduccio">
                 <h2>Fira d'Adopcions Pet&Co: Una nova oportunitat per estimar</h2>
-                <p>A Pet&Co creiem que tots els animals mereixen una llar on rebre amor, respecte i totes les cures que
+                <p >A Pet&Co creiem que tots els animals mereixen una llar on rebre amor, respecte
+                    i totes les cures que
                     necessiten. Per això, organitzem la nostra Fira d'Adopcions de Gats i Gossos, una iniciativa
                     solidària que vol donar visibilitat als animals que busquen una família i una segona oportunitat.
                 </p>
@@ -56,13 +57,13 @@
                     Vine a conèixer-los, potser el teu millor amic t'està esperant!
                 </p>
             </section>
-            <section class="seccio contenidorImatges foto1">
+            <section class="contenidorImatges foto1">
                 <img src="media/imatges/fira-adopcio-1.jpg" class="imatgeAdopcio" alt="Imatge d'un gos per adoptar">
             </section>
-            <section class="seccio contenidorImatges foto2">
+            <section class="contenidorImatges foto2">
                 <img src="media/imatges/fira-adopcio-2.jpg" class="imatgeAdopcio" alt="Imatge d'un gat per adoptar">
             </section>
-            <section class="seccio video">
+            <section class="video">
                 <h2>Coneix el Cotó, un cor gegant que espera una llar</h2>
                 <p>Avui us presentem el Cotó, un dels nostres avis més especials</p>
                 <p>Amb els seus 8 anyets, aquest iaio mestís és un d'aquells gossos que, tot i tenir un cor tan gran com
@@ -75,17 +76,66 @@
                 <p>No deixem que el Cotó continuï esperant. Potser tu ets aquella família que tant necessita. </p>
                 <div class="contenidorVideo">
                     <video controls class="videoAdopcio" preload="metadata">
-                        <source src="/media/videos/Coto-1.mp4" type="video/mp4">
+                        <source src="media/videos/Coto-1.mp4" type="video/mp4">
                     </video>
                     <video controls class="videoAdopcio" preload="metadata">
-                        <source src="/media/videos/Coto-2.mp4" type="video/mp4">
+                        <source src="media/videos/Coto-2.mp4" type="video/mp4">
                     </video>
                 </div>
             </section>
-            <section class="seccio taula">
-                <h2>Activitats programades</h2>
+            <section class="taula">
+                <div class="contenidorTaula">
+                    <table>
+                        <caption class="miniTitol">Activitats programades</caption>
+                        <thead>
+                            <tr>
+                                <th>Franja</th>
+                                <th>Hora</th>
+                                <th>Activitat</th>
+                                <th>Lloc</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th rowspan="3">Matí</th>
+                                <td>10:00</td>
+                                <td>Desfilada dels peluts</td>
+                                <td>Escenari</td>
+                            </tr>
+                            <tr>
+                                <td>11:00</td>
+                                <td>Coneix els nostres invisibles</td>
+                                <td>Pista</td>
+                            </tr>
+                            <tr>
+                                <td>12:00</td>
+                                <td>Taller d'adopció responsable</td>
+                                <td>Taller</td>
+                            </tr>
+                            <tr>
+                                <td colspan="4">Pausa per dinar (13:30 a 15:00)</td>
+                            </tr>
+                            <tr>
+                                <th rowspan="3">Tarda</th>
+                                <td>15:00</td>
+                                <td>Photocall solidari</td>
+                                <td>Pista</td>
+                            </tr>
+                            <tr>
+                                <td>16:00</td>
+                                <td>Mercadet solidari</td>
+                                <td>Plaça</td>
+                            </tr>
+                            <tr>
+                                <td>18:00</td>
+                                <td>Passejades amb els nostres gossos</td>
+                                <td>Pista i voltants</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
-            <section class="seccio llista">
+            <section class="llista">
                 <h2>Més sobre les activitats</h2>
                 <ol>
                     <li><b>Desfilada dels peluts:</b> Una petita desfilada perquè els peluts mostrin tot el seu encant i
@@ -94,8 +144,13 @@
                         una
                         família i dona'ls l'oportunitat de trobar el seu lloc al món</li>
                     <li><b>Taller d'adopció responsable:</b> Aprèn tot el que cal saber abans d'adoptar i descobreix com
-                        oferir
-                        una vida feliç al teu nou millor amic</li>
+                        oferir una vida feliç al teu nou millor amic
+                        <ul>
+                            <li>Preparar la llar per a la seva arribada</li>
+                            <li>Conèixer les responsabilitats que implica adoptar</li>
+                            <li>Resoldre dubtes sobre les seves cures i necessitats</li>
+                        </ul>
+                    </li>
                     <li>
                         <b>Photocall solidari: </b>Emporta't un record ben especial de la fira amb una fotografia
                         divertida al
@@ -107,59 +162,73 @@
                         mentre col·labores amb una bona causa
                     </li>
                     <li>
-                        Passejades amb els nostres gossos: Comparteix una estona de passeig, carícies i jocs amb alguns
+                        <b>Passejades amb els nostres gossos:</b> Comparteix una estona de passeig, carícies i jocs amb
+                        alguns
                         dels nostres peluts i deixa't conquerir per la seva personalitat
                     </li>
-                    <p><b class="miniTitol">Perquè cada petjada mereix trobar el seu camí cap a una llar.</b></p>
                 </ol>
+                <br><b class="miniTitol">Perquè cada petjada mereix trobar el seu camí cap a una llar.</b>
             </section>
-            <section class="seccio formulari">
-                <section class="dades">
-                    <form class="contenidorFormulariEvents">
-                        <div class="nom">
-                            <label for="nom">Nom:</label>
-                            <input id="nom" type="text" name="nom" required>
-                        </div>
-                        <div class="email">
-                            <label for="email">Correu electrònic:</label>
-                            <input id="email" type="email" name="email" required>
-                        </div>
-                        <div class="activitats">
-                            <fieldset>
-                                <legend>Escull en quines activitats vols participar:</legend>
-                                <div>
-                                    <input type="checkbox" id="desfilada" name="desfilada" checked />
-                                    <label for="desfilada">Desfilada dels peluts</label>
-                                </div>
-                                <div>
-                                    <input type="checkbox" id="invisibles" name="invisibles" checked />
-                                    <label for="invisibles">Coneix els nostres invisibles</label>
-                                </div>
-                                <div>
-                                    <input type="checkbox" id="taller" name="taller" checked />
-                                    <label for="taller">Taller d'adopció responsable</label>
-                                </div>
-                                <div>
-                                    <input type="checkbox" id="photocall" name="photocall" checked />
-                                    <label for="photocall">Photocall solidari</label>
-                                </div>
-                                <div>
-                                    <input type="checkbox" id="mercadet" name="mercadet" checked />
-                                    <label for="mercadet">Mercadet solidari</label>
-                                </div>
-                                <div>
-                                    <input type="checkbox" id="passejades" name="passejades" checked />
-                                    <label for="passejades">Passejades amb els nostres gossos</label>
-                                </div>
-                            </fieldset>
-                        </div>
-                        <div class="politica">
-                            <label class="acceptar"><input type="checkbox" name="privacitat" required> Accepto la <a
-                                    href="politicaPrivacitat.html">política de privacitat</a></label>
-                            <button type="submit" class="enviar">Enviar</button>
-                        </div>
-                    </form>
-                </section>
+            <section class="formulari">
+                <form action="" method="get" class="contenidorFormulariEvents">
+                    <div class="nom">
+                        <label for="nom">Nom:</label>
+                        <input id="nom" type="text" name="nom" required>
+                    </div>
+                    <div class="email">
+                        <label for="email">Correu electrònic:</label>
+                        <input id="email" type="email" name="email" required>
+                    </div>
+                    <div class="numero">
+                        <label for="num">Nombre de persones que vindreu (màxim 10):</label>
+                        <input id="num" type="number" name="num" min="1" max="10" required>
+                    </div>
+                    <div class="gos">
+                        <fieldset>
+                            <legend class="miniTitol">Vindràs amb el teu gos?</legend>
+                            <div class="vindrasGos">
+                                <input type="radio" id="siGos" name="gos" value="siGos" />
+                                <label for="siGos">Sí</label>
+                                <input type="radio" id="noGos" name="gos" value="noGos" required />
+                                <label for="noGos">No</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <div class="activitats">
+                        <fieldset>
+                            <legend class="miniTitol">Escull en quines activitats vols participar:</legend>
+                            <div>
+                                <input type="checkbox" id="desfilada" name="desfilada" />
+                                <label for="desfilada">Desfilada dels peluts</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="invisibles" name="invisibles" />
+                                <label for="invisibles">Coneix els nostres invisibles</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="taller" name="taller" />
+                                <label for="taller">Taller d'adopció responsable</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="photocall" name="photocall" />
+                                <label for="photocall">Photocall solidari</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="mercadet" name="mercadet" />
+                                <label for="mercadet">Mercadet solidari</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="passejades" name="passejades" />
+                                <label for="passejades">Passejades amb els nostres gossos</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                    <div class="politica">
+                        <label class="acceptar"><input type="checkbox" name="privacitat" required> Accepto la <a
+                                href="politicaPrivacitat.html">política de privacitat</a></label>
+                        <button type="submit" class="enviar">Enviar</button>
+                    </div>
+                </form>
             </section>
         </section>
     </main>

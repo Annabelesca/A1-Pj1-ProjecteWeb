@@ -45,6 +45,7 @@ body {
     line-height: 1.6;
 }
 
+
 /* ===== 3. Caixes comunes (capçalera, footer, avís i seccions) ===== */
 /* Amplada, centrades, amb vores arrodonides i ombra */
 #Capcalera_sticky,
@@ -64,6 +65,12 @@ footer,
 .seccio {
     margin-top: 20px;
     margin-bottom: 20px;
+}
+
+/* Fons i alineació del text de les seccions */
+.seccio {
+    background-color: #e8e1cb9d;
+    text-align: left;
 }
 
 
@@ -168,13 +175,8 @@ footer a {
 }
 
 
-/* ===== 6) Seccions i grid de la pàgina d'inici ===== */
-.seccio {
-    background-color: #e8e1cb9d;
-    text-align: left;
-}
-
-/* Grid: en mòbil, una columna amb l'ordre secció 1, 2 i notícies */
+/* ===== 6. Grids de les pàgines (en mòbil, una sola columna) ===== */
+/* Inici. Grid: en mòbil, una columna amb l'ordre secció 1, 2 i notícies */
 .contenidorIndex {
     display: grid;
     grid-template-columns: 1fr;
@@ -184,7 +186,6 @@ footer a {
         "sec2"
         "not";
 }
-
 
 /* Àrea del grid de cadascuna */
 .seccio-1 {
@@ -223,10 +224,11 @@ footer a {
     grid-area: proveidors;
 }
 
-/* Grid: en mòbil, una columna amb l'ordre introduccio, foto1, foto2, video, taula, llista i formulari*/
+/* Events. Grid: en mòbil, una columna amb l'ordre introduccio, foto1, foto2, video, taula, llista i formulari */
 .contenidorEvents {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    /* minmax(0, 1fr) evita que la taula eixampli la columna */
     gap: 20px;
     grid-template-areas:
         "introduccio"
@@ -238,9 +240,59 @@ footer a {
         "formulari";
 }
 
+/* Àrea del grid de cadascuna de les seccions d'esdeveniments */
+.introduccio {
+    grid-area: introduccio;
+}
+
+.foto1 {
+    grid-area: foto1;
+}
+
+.foto2 {
+    grid-area: foto2;
+}
+
+.video {
+    grid-area: video;
+}
+
+.taula {
+    grid-area: taula;
+}
+
+.llista {
+    grid-area: llista;
+}
+
+/* El formulari és comú a Events i Contacte */
+.formulari {
+    grid-area: formulari;
+}
+
+/* Contacte. Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
+.contenidorContacte {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "dades"
+        "formulari"
+        "mapa";
+}
+
+/* Àrea del grid de cadascuna */
+.dades {
+    grid-area: dades;
+}
+
+.mapa {
+    grid-area: mapa;
+}
 
 
-/* Aspecte comú dels tres apartats interiors (seecio 1, 2 i notícies) */
+/* ===== 7. Caixes interiors de les pàgines ===== */
+/* Aspecte comú de les caixes interiors (Inici, Qui som, Events i Contacte) */
 .seccio-1,
 .seccio-2,
 .noticies,
@@ -255,15 +307,15 @@ footer a {
 .foto2,
 .video,
 .taula,
-.llista,
-.formulari {
-    padding: 30px;
+.llista {
+    padding: 16px;
     border: 1px solid #333;
     border-radius: 25px;
     background-color: #f3efe29d;
 }
 
 
+/* ===== 8. Imatges i vídeos ===== */
 /* Imatges de menjar (secció 1): centrades i adaptables */
 .contenidorImatges {
     display: flex;
@@ -288,13 +340,29 @@ footer a {
     height: auto;
 }
 
+/* Logos dels proveïdors (Qui som): mai més amples que la caixa */
+.imatgeProveidor {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Fotos de la fira d'adopció (Events): mai més amples que la caixa */
 .imatgeAdopcio {
     width: 350px;
     max-width: 100%;
     height: auto;
 }
 
-/* Imatges de menjar (secció 1): centrades i adaptables */
+/* Mapa: mai més ample que la caixa */
+.imatgeMapa {
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Vídeos d'adopció: centrats i adaptables */
 .contenidorVideo {
     display: flex;
     flex-wrap: wrap;
@@ -303,8 +371,15 @@ footer a {
     gap: 20px;
 }
 
+/* Cada vídeo, mai més ample que la caixa */
+.videoAdopcio {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
 
-/* ===== 7. Títols ===== */
+
+/* ===== 9. Títols ===== */
 h1 {
     font-size: 1.5rem;
     margin-top: 0;
@@ -317,72 +392,14 @@ main>h1 {
     text-align: center;
 }
 
-/* ===== 8. Contacte (dades, formulari i mapa) ===== */
-/* Text destacat de les dades de contacte (Direcció, Telèfon...) */
+/* Text destacat (dades de contacte, títol de la taula, títols dels fieldset...) */
 .miniTitol {
     font-size: 1.2rem;
     font-weight: bold;
 }
 
-/* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
-.contenidorContacte {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    grid-template-areas:
-        "dades"
-        "formulari"
-        "mapa";
-}
 
-/* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
-.contenidorFormulariEvents {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    grid-template-areas:
-        "nom"
-        "email"
-        "activitats"
-        "politica";
-}
-
-.nom {
-    grid-area: nom;
-}
-
-.email {
-    grid-area: email;
-}
-
-.activitats {
-    grid-area: activitats;
-}
-
-.politica {
-    grid-area: politica;
-}
-
-/* Àrea del grid de cadascuna */
-.dades {
-    grid-area: dades;
-}
-
-.formulari {
-    grid-area: formulari;
-}
-
-.mapa {
-    grid-area: mapa;
-}
-
-/* Formulari: els camps en una sola columna, un sota l'altre */
-.contenidorFormulari {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-}
-
+/* ===== 10. Formularis (Contacte i Events) ===== */
 /* Els camps del formulari hereten la tipografia de la pàgina */
 input,
 textarea,
@@ -402,9 +419,10 @@ label {
     margin-bottom: 4px;
 }
 
-/* Camps de text i correu: a tot l'ample de la caixa */
+/* Camps de text, correu i número: a tot l'ample de la caixa */
 input[type="text"],
-input[type="email"] {
+input[type="email"],
+input[type="number"] {
     width: 100%;
     height: 50px;
 }
@@ -415,36 +433,147 @@ textarea {
     height: 150px;
 }
 
+/* El fieldset no pot ser més ample que la caixa (per defecte empeny el contingut) */
+fieldset {
+    min-width: 0;
+}
+
 /* Enllaç de la política de privacitat dins del formulari i del mapa */
 form a,
 .mapa p a {
     color: #000000;
 }
 
-/* Mapa: mai més ample que la caixa */
-.imatgeMapa {
-    width: 800px;
-    max-width: 100%;
-    height: auto;
+/* Formulari de Contacte: els camps en una sola columna, un sota l'altre */
+.contenidorFormulari {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
 }
 
-/* Logos dels proveïdors (Qui som): mai més amples que la caixa */
-.imatgeProveidor {
-    width: 400px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
+/* Formulari d'Events. Grid: en mòbil, una columna amb l'ordre nom, correu, número, gos, activitats i política */
+.contenidorFormulariEvents {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    grid-template-areas:
+        "nom"
+        "email"
+        "numero"
+        "gos"
+        "activitats"
+        "politica";
 }
 
-.videoAdopcio {
-    width: 500px;
-    max-width: 100%;
-    height: auto;
+/* Àrea del grid de cadascun dels camps */
+.nom {
+    grid-area: nom;
+}
+
+.email {
+    grid-area: email;
+}
+
+.numero {
+    grid-area: numero;
+}
+
+.gos {
+    grid-area: gos;
+}
+
+.activitats {
+    grid-area: activitats;
+}
+
+.politica {
+    grid-area: politica;
+}
+
+/* Pregunta del gos: botons Sí i No en una sola línia */
+.vindrasGos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vindrasGos label {
+    margin-bottom: 0;
+}
+
+/* Cada casella amb el seu text, en una sola línia */
+.activitats div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* El label no necessita el marge inferior que té per defecte */
+.activitats label {
+    margin-bottom: 0;
+}
+
+/* Separació entre el check de la política i el botó Enviar */
+.politica label {
+    margin-bottom: 12px;
+}
+
+/* Botó Enviar: verd de la web, vora més fosca i cursor de maneta */
+.enviar {
+    background-color: #5fa253;
+    border-radius: 5px;
+    border-color: #396332;
+    padding: 6px 16px;
+    cursor: pointer;
 }
 
 
+/* ===== 11. Taula d'activitats (Events) ===== */
+/* Ocupa tot l'ample de la caixa */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
 
-/* ===== 9. Tauleta (a partir de 768 px) ===== */
+/* Títol de la taula */
+caption {
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+/* Cel·les: vora fina i espai interior (compacte en mòbil) */
+th,
+td {
+    border: 1px solid #333;
+    padding: 4px;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Capçalera i columna de franges: colors com els de la web */
+thead th,
+tbody th {
+    background-color: #5fa253;
+    color: #e7e1cb;
+}
+
+/* Fila de la pausa: centrada i amb un altre fons */
+td[colspan] {
+    text-align: center;
+    background-color: #e9b37d;
+    font-style: italic;
+}
+
+/* Si la taula no hi cap en pantalles molt estretes, es pot desplaçar */
+.contenidorTaula {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+
+/* ===== 12. Tauleta (a partir de 768 px) ===== */
 @media screen and (min-width: 768px) {
 
     #Capcalera_sticky,
@@ -469,6 +598,25 @@ form a,
         text-align: justify;
     }
 
+    /* Caixes interiors: més espai a partir de tauleta */
+    .seccio-1,
+    .seccio-2,
+    .noticies,
+    .dades,
+    .formulari,
+    .mapa,
+    .fundador1,
+    .fundador2,
+    .proveidors,
+    .introduccio,
+    .foto1,
+    .foto2,
+    .video,
+    .taula,
+    .llista {
+        padding: 30px;
+    }
+
     /* Qui som: fundadors en 2 columnes iguals i els proveïdors a sota */
     .contenidorQuiSom {
         grid-template-columns: repeat(2, 1fr);
@@ -479,20 +627,44 @@ form a,
             "proveidors proveidors";
     }
 
-    /* Grid: en mòbil, una columna amb l'ordre dades contacte, formulari de contacte i mapa */
+    /* Events: fotos una al costat de l'altra i la resta apilat */
+    .contenidorEvents {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "introduccio introduccio"
+            "foto1 foto2"
+            "video video"
+            "taula taula"
+            "llista llista"
+            "formulari formulari";
+    }
+
+    /* Formulari d'Events: nom, correu, número i gos a l'esquerra, activitats a la dreta i política a sota */
     .contenidorFormulariEvents {
-        display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 20px;
         grid-template-areas:
             "nom activitats"
             "email activitats"
+            "numero activitats"
+            "gos activitats"
             "politica politica";
+    }
+
+    /* Més separació entre les caselles de les activitats */
+    .activitats div {
+        margin-bottom: 8px;
+    }
+
+    /* Taula: més espai i lletra més gran a partir de tauleta */
+    th,
+    td {
+        padding: 6px;
+        font-size: 0.9rem;
     }
 }
 
 
-/* ===== 10. PC (a partir de 1024 px) ===== */
+/* ===== 13. PC (a partir de 1024 px) ===== */
 @media screen and (min-width: 1024px) {
 
     /* Evita que les caixes s'estirin massa en monitors grans */
@@ -528,7 +700,7 @@ form a,
         justify-content: flex-end;
     }
 
-    /* Grid de 3 columnes: seccions a l'esquerra i notícies a la dreta (2 files) */
+    /* Inici. Grid de 3 columnes: seccions a l'esquerra i notícies a la dreta (2 files) */
     .contenidorIndex {
         grid-template-columns: repeat(3, 1fr);
         grid-template-rows: auto;
@@ -536,6 +708,17 @@ form a,
         grid-template-areas:
             "sec1 sec1 not"
             "sec2 sec2 not";
+    }
+
+    /* Events: introducció i fotos a dalt, vídeo a sota, taula (2 columnes) i llista (1), i formulari */
+    .contenidorEvents {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "introduccio introduccio foto1"
+            "introduccio introduccio foto2"
+            "video video video"
+            "taula taula llista"
+            "formulari formulari formulari";
     }
 
     /* Contacte: dades i formulari en 2 columnes (1,4 i 1) i el mapa a sota */
