@@ -753,14 +753,14 @@ td[colspan] {
         gap: 20px;
         grid-template-areas:
             "introduccio introduccio introduccio"
-            "foto1 foto2 video"
-            "taula taula llista"
+            "foto1 video video"
+            "foto2 video video"
+            "taula taula taula"
+            "llista llista llista"
             "formulari formulari formulari";
     }
 
     /* Events: les caixes de les fotos i de la taula s'ajusten al seu contingut */
-    .foto1,
-    .foto2,
     .taula {
         align-self: start;
     }
