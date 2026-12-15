@@ -10,37 +10,45 @@
     <link rel="icon" href="media/imatges/favicon.ico" sizes="any"> <!-- Icona de la pàgina web -->
     <link rel="stylesheet" href="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
 
+    <!-- Descripció de la pàgina web -->
     <title>Pet&Co, tot per als teus animals</title>
     <meta name="description"
         content="Botiga d'articles per a mascotes a Tarragona, amb tenda física i botiga en línia.">
-    <!-- Descripció de la pàgina web -->
 </head>
 
 <body>
-    <header id="Capcalera_sticky">
+    <!-- Una capçalera de tipus sticky (al PC, al mòbil no, perquè tapa tota la pantalla) amb la barra de navegació i dades de l'empresa -->
+    <!-- La capçalera es marca amb schema.org com a PetStore: nom, horari, telèfon i correu -->
+    <header id="Capcalera_sticky" itemscope itemtype="https://schema.org/PetStore">
+        <meta itemprop="name" content="Pet&Co">
+        <meta itemprop="openingHours" content="Mo-Fr 09:00-18:00">
         <nav>
             <img class="icones" src="media/imatges/logo.png" alt="Logo de Pet&Co"> <!-- Logo de la pàgina web -->
-            <a href="index.html">Inici</a>  <!-- Enllaç a la pàgina d'inici  -->
+            <a href="index.html">Inici</a> <!-- Enllaç a la pàgina d'inici  -->
             <a href="contacte.html">Contacte</a> <!-- Enllaç a la pàgina de contacte -->
             <a href="events.html">Esdeveniments</a> <!-- Enllaç a la pàgina d'esdeveniments -->
             <a href="quiSom.html">Qui som</a> <!-- Enllaç a la pàgina de qui som -->
         </nav>
-        <section class="telefon">
-            <p><img class="icones" src="media/imatges/Telefon_icona.svg" alt="Telèfon"> 977 00 00 00</p>
-            <p><a href="mailto:info@petco.cat">info@petco.cat</a></p>
+        <div class="telefon">
+            <p><img class="icones" src="media/imatges/Telefon_icona.svg" alt="Telèfon"> <span itemprop="telephone">977 00 00 00</span></p>
+            <p><a itemprop="email" href="mailto:info@petco.cat">info@petco.cat</a></p>
             <p>Tarragona · Dl-Dv 9-18h</p>
-        </section>
+        </div>
     </header>
+    <!-- El cos de l'index, avis de cookies, seccions amb informació i notícies -->
     <main>
         <h1>Pet&Co, tot per als teus animals</h1>
-        <section class="avis-galetes">
+        <!-- Avís de galetes: informatiu, ja que no guardem cookies. Inclou un enllaç a la política de privacitat -->
+        <div class="avis-galetes">
             <img class="icona-galeta" src="media/imatges/Galeta_icona.png" alt="Icona de galeta">
             <p>Aquesta web només utilitza galetes tècniques necessàries per funcionar. No fem servir galetes de
                 seguiment ni de publicitat. Més informació a la <a href="politicaPrivacitat.html">política de
                     privacitat</a>.
             </p>
-        </section>
-        <section class="seccio contenidorIndex">
+        </div>
+        <!-- Conté el grid que donarà format a la pàgina. 1 columna en mòbil i 3 en PC -->
+        <div class="seccio contenidorIndex">
+            <!-- Informació sobre l'alimentació -->
             <section class="seccio-1">
                 <h2>Alimentació saludable per a mascotes</h2>
                 <p>Una alimentació de qualitat és el pilar fonamental perquè el teu company gaudeixi d'una vida llarga,
@@ -56,6 +64,7 @@
                 <p>A Pet&Co prioritzem la salut del teu company amb una alimentació nutricionalment balancejada i, a
                     més, deliciosa per als teus peluts. Perquè creiem que cuidar-los per dins és la millor manera
                     d'estimar-los, i volem que cada àpat sigui un moment segur, nutritiu i irresistible.</p>
+                <!-- Dues imatges d'alimentació. L'alt facilita l'accessibilitat -->
                 <div class="contenidorImatges">
                     <img class="imatgeMenjar" src="media/imatges/Gosbi_Pinso.png"
                         alt="Pinso gosbi exclusive premium de peix">
@@ -63,6 +72,7 @@
                         alt="Menjar steamed gosbi de pollastre i anec">
                 </div>
             </section>
+            <!-- Informació sobre la higiene -->
             <section class="seccio-2">
                 <h2>Higiene adequada per a mascotes</h2>
                 <p>Mantenir una bona rutina d'higiene va molt més enllà de l'estètica: és una part essencial de la salut
@@ -79,6 +89,7 @@
                     solucions pràctiques i agradables que converteixen la rutina de cura personal en una experiència
                     tranquil·la, fàcil i positiva tant per a tu com per als teus peluts.</p>
             </section>
+            <!-- Notícies. S'inclou una llista no ordenada. Es fa servir <aside> perquè les notícies són contingut complementari, no del tema principal de la pàgina -->
             <aside class="noticies">
                 <h2>Notícies</h2>
                 <h3>Canvi d'alimentació, grapat a grapat</h3>
@@ -107,8 +118,9 @@
                     moment amb carícies o un petit premi: així ho associarà amb una estona de relaxació i complicitat
                     amb tu.</p>
             </aside>
-        </section>
+        </div>
     </main>
+    <!-- Peu de pàgina amb la icona del copyright i enllaç a la política de privacitat -->
     <footer>
         <p>&copy; 2026 Pet&Co. Tots els drets reservats.</p>
         <p><a href="politicaPrivacitat.html">Política de privacitat</a></p>

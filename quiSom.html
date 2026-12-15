@@ -10,14 +10,18 @@
     <link rel="icon" href="media/imatges/favicon.ico" sizes="any"> <!-- Icona de la pàgina web -->
     <link rel="stylesheet" href="css/estils.css"> <!-- Enllaç a l'arxiu d'estil -->
 
+    <!-- Descripció de la pàgina web -->
     <title>Pet&Co, descobreix les cares darrere de Pet&Co</title>
     <meta name="description"
         content="Botiga d'articles per a mascotes a Tarragona, amb tenda física i botiga en línia. Descobreix els fundadors">
-    <!-- Descripció de la pàgina web -->
 </head>
 
 <body>
-    <header id="Capcalera_sticky">
+    <!-- Una capçalera de tipus sticky (al PC, al mòbil no, perquè tapa tota la pantalla) amb la barra de navegació i dades de l'empresa -->
+    <!-- La capçalera es marca amb schema.org com a PetStore: nom, horari, telèfon i correu -->
+    <header id="Capcalera_sticky" itemscope itemtype="https://schema.org/PetStore">
+        <meta itemprop="name" content="Pet&Co">
+        <meta itemprop="openingHours" content="Mo-Fr 09:00-18:00">
         <nav>
             <img class="icones" src="media/imatges/logo.png" alt="Logo de Pet&Co"> <!-- Logo de la pàgina web -->
             <a href="index.html">Inici</a> <!-- Enllaç a la pàgina d'inici  -->
@@ -25,22 +29,27 @@
             <a href="events.html">Esdeveniments</a> <!-- Enllaç a la pàgina d'esdeveniments -->
             <a href="quiSom.html">Qui som</a> <!-- Enllaç a la pàgina de qui som -->
         </nav>
-        <section class="telefon">
-            <p><img class="icones" src="media/imatges/Telefon_icona.svg" alt="Telèfon"> 977 00 00 00</p>
-            <p><a href="mailto:info@petco.cat">info@petco.cat</a></p>
+        <div class="telefon">
+            <p><img class="icones" src="media/imatges/Telefon_icona.svg" alt="Telèfon"> <span itemprop="telephone">977 00 00 00</span></p>
+            <p><a itemprop="email" href="mailto:info@petco.cat">info@petco.cat</a></p>
             <p>Tarragona · Dl-Dv 9-18h</p>
-        </section>
+        </div>
     </header>
-    <main>
-        <h1>Coneix els fundadors de Pet&Co</h1>
-        <section class="avis-galetes">
+    <!-- El cos de la pàgina: Presentació dels dos fundadors i la seva descripció. També la llista de proveïdors amb el logo i enllaç -->
+    <!-- Schema.org: tota la pàgina es marca com a AboutPage i el h1 és el seu nom -->
+    <main itemscope itemtype="https://schema.org/AboutPage">
+        <h1 itemprop="name">Coneix els fundadors de Pet&Co</h1>
+        <!-- Avís de galetes: informatiu, ja que no guardem cookies. Inclou un enllaç a la política de privacitat -->
+        <div class="avis-galetes">
             <img class="icona-galeta" src="media/imatges/Galeta_icona.png" alt="Icona de galeta">
             <p>Aquesta web només utilitza galetes tècniques necessàries per funcionar. No fem servir galetes de
                 seguiment ni de publicitat. Més informació a la <a href="politicaPrivacitat.html">política de
                     privacitat</a>.
             </p>
-        </section>
-        <section class="seccio contenidorQuiSom">
+        </div>
+        <!-- Defineix el grid de la pàgina: 1 columna a mòbil, 2 a tauleta i al PC -->
+        <div class="seccio contenidorQuiSom">
+            <!-- Es presenta a la Mara Formal com a fundadora i es posa una imatge. La imatge té un alt per facilitar accessibilitat -->
             <section class="fundador1">
                 <h2>Mara Formal</h2>
                 <div class="contenidorImatges">
@@ -53,10 +62,12 @@
                     important es pren abans d'esmorzar, i cap reunió s'acaba sense una becaina. Per això les convoca
                     ella, les presideix estirada a terra i les clou quan decideix que tocava dormir. </p>
                 <p>A les reunions
-                    sempre l'acompanya la seva secretària, la Zarigüeya, una joguina de peluix blanquinosa de poques paraules i
+                    sempre l'acompanya la seva secretària, la Zarigüeya, una joguina de peluix blanquinosa de poques
+                    paraules i
                     gran discreció, que ho apunta tot (o això diu) i no ha filtrat mai cap decisió. Se sospita que la
                     Mara és la veritable propietària de l'empresa i que l'Annabel només omple els papers.</p>
             </section>
+            <!-- Es presenta a la Mara Informal com a fundadora i es posa una imatge. La imatge té un alt per facilitar accessibilitat -->
             <section class="fundador2">
                 <h2>Mara Informal</h2>
                 <div class="contenidorImatges">
@@ -66,12 +77,15 @@
                 <p>Quan la Mara es treu la corbata imaginària, es converteix en l'ànima de Pet&Co. Rep els clients amb
                     una festa de cua i fa de relacions públiques sense contracte, amb una eficàcia sospitosa: no hi ha
                     humà que se li resisteixi. </p>
-                <p>La seva millor amiga és la Zarigüeya, una joguina de peluix blanquinosa que du a tot arreu, la rebolca per la botiga
+                <p>La seva millor amiga és la Zarigüeya, una joguina de peluix blanquinosa que du a tot arreu, la
+                    rebolca per la botiga
                     i defensa amb tota la seva vida. Entre joc i joc, prova cada joguina (i és la darrera a deixar-la
                     anar), i si hi ha menjar a prop, ja hi és. Quan s'ha cansat de tant treballar, s'enrotlla amb la
                     Zarigüeya i dorm com un tronc. Si sents el crit d'una bossa de galetes, tranquil: ja hi és de camí.
                 </p>
             </section>
+            <!-- Llistat dels proveïdors amb imatge de logo (amb l'alt també). Els enllaços s'obren a una pestanya nova -->
+            <!-- Enllaç extern en pestanya nova. noopener: la pàgina nova no pot accedir a la nostra. noreferrer: no li diem d'on venim -->
             <section class="proveidors">
                 <h2>Els nostres proveïdors</h2>
                 <p>Pet&Co treballa amb proveïdors de confiança, que comparteixen la nostra passió per les mascotes i el
@@ -79,24 +93,25 @@
                     qualitat i seguretat.</p>
                 <p><b class="miniTitol">Gosbi:</b> Especialitzat en aliments naturals per a gossos i gats</p>
                 <div class="contenidorImatges">
-                    <a href="https://gosbi.com" target="_blank"><img class="imatgeProveidor" src="media/imatges/gosbi.png"
-                            alt="Logo del proveïdor Gosbi"></a>
+                    <a href="https://gosbi.com" target="_blank" rel="noopener noreferrer"><img class="imatgeProveidor"
+                            src="media/imatges/gosbi.png" alt="Logo del proveïdor Gosbi"></a>
                 </div>
                 <p><b class="miniTitol">Guaw:</b> Fabricant de joguines ecològiques i duradores</p>
                 <div class="contenidorImatges">
-                    <a href="https://guaw.com/" target="_blank"><img class="imatgeProveidor" src="media/imatges/guaw.png"
-                            alt="Logo del proveïdor Guaw"></a>
+                    <a href="https://guaw.com/" target="_blank" rel="noopener noreferrer"><img class="imatgeProveidor"
+                            src="media/imatges/guaw.png" alt="Logo del proveïdor Guaw"></a>
                 </div>
                 <p><b class="miniTitol">Spark Paws:</b> Distribuïdor d'accessoris de moda per a mascotes</p>
                 <div class="contenidorImatges">
-                    <a href="https://www.sparkpaws.es/" target="_blank"><img class="imatgeProveidor" src="media/imatges/sparkpaws.png"
+                    <a href="https://www.sparkpaws.es/" target="_blank" rel="noopener noreferrer"><img
+                            class="imatgeProveidor" src="media/imatges/sparkpaws.png"
                             alt="Logo del proveïdor Spark Paws"></a>
                 </div>
 
             </section>
-        </section>
+        </div>
     </main>
-
+    <!-- Peu de pàgina amb la icona del copyright i enllaç a la política de privacitat -->
     <footer>
         <p>&copy; 2026 Pet&Co. Tots els drets reservats.</p>
         <p><a href="politicaPrivacitat.html">Política de privacitat</a></p>
